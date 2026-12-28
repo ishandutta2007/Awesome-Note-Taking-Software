@@ -130,6 +130,9 @@ The global note-taking and knowledge management software market is estimated at 
 - **[Fossil](https://github.com/drhsqlite/fossil-mirror)** [![Stars](https://img.shields.io/github/stars/drhsqlite/fossil-mirror?style=social&color=white)](https://github.com/drhsqlite/fossil-mirror/stargazers)  
   **Self-contained software development management system integrating distributed version control, wiki, and issue tracking.** BSD-2-Clause licensed. 🦴
 
+- **[Pin](https://github.com/Sonnik73/Pin)** [![Stars](https://img.shields.io/github/stars/Sonnik73/Pin?style=social&color=white)](https://github.com/Sonnik73/Pin/stargazers)  
+  **Offline Markdown notes, backlinks, and a daily journal alongside task planning.** Built with Kotlin and Compose for Android and Windows. GPL-3.0 licensed. 📝
+
 ---
 
 ## 🛠️ How to Contribute 🤝
